@@ -14,9 +14,9 @@
 >
 > เผยแพร่ชุดข้อมูลและโค้ดรุ่นเสนอพิจารณา **RHIT V10.0 Candidate** ที่ผ่านการตรวจสอบความถูกต้องข้ามไฟล์ครบทุกฉบับแล้ว (ตรวจสอบโดย **OrrNode** และ **Gemini**) รุ่นนี้สามารถปิดวงจรสมการของภาคมืดได้โดยไม่เพิ่มพารามิเตอร์อิสระตัวใหม่ ($f_a = M_I = 6.288608 \times 10^{12}\text{ GeV}$) ได้ค่ามวลสสารมืดสเกลาร์ $m_{\text{eff}}^{\text{(V10)}} = 3.297879 \times 10^{-20}\text{ eV}$, รัศมีโซลิตอน $R_{\text{TF,vac}}^{\text{(V10)}} = 235.9135\text{ pc}$, วิวัฒนาการ $G_N(z)$ ยุครังสี ($\Omega_r = 9.1627 \times 10^{-5}$) และค่าจับคู่หลุมดำ $\text{M87}^*$ $\alpha_g = 1.6041$ โดยยังคงรักษาค่าสังเกตการณ์แกนกลาง SSOT ทั้ง 22 ค่า ($\chi^2 = 1.9421$, $\text{dof} = 4$) ไว้ครบถ้วน 100%
 >
-> * **หน้าเผยแพร่บน GitHub (`v10.0.0-candidate`):** [ดูแพ็กเกจ Release และโค้ด](https://github.com)
-> * **คลังข้อมูลและเลข DOI บน Zenodo (`10.5281/zenodo.24644937`):** [เปิดดูหน้า Zenodo และอ่านไฟล์ PDF ออนไลน์](https://doi.org)
-> * **คู่มือปฏิบัติการและใบรับรองผลการตรวจสอบ:** [`reports_and_v10_draft/`](https://github.com)
+> * **หน้าเผยแพร่บน GitHub (`v10.0.0-candidate`):** [ดูแพ็กเกจ Release และโค้ด](https://github.com/suchartorr/RHIT-V8.5-Master-Solution/releases/tag/v10.0.0-candidate)
+> * **คลังข้อมูลและเลข DOI บน Zenodo (`10.5281/zenodo.24644937`):** [เปิดดูหน้า Zenodo และอ่านไฟล์ PDF ออนไลน์](https://doi.org/10.5281/zenodo.24644937)
+> * **คู่มือปฏิบัติการและใบรับรองผลการตรวจสอบ:** [`reports_and_v10_draft/`](https://github.com/suchartorr/RHIT-V8.5-Master-Solution/tree/main/reports_and_v10_draft)
 
 ---
 
