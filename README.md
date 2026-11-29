@@ -14,9 +14,9 @@
 >
 > A new candidate release (**V10.0 Candidate**) has been published and cross-file audited (verified by **OrrNode** & **Gemini**). It closes the dark sector with **zero new free input parameters** ($f_a = M_I = 6.288608 \times 10^{12}\text{ GeV}$), deriving $m_{\text{eff}}^{\text{(V10)}} = 3.297879 \times 10^{-20}\text{ eV}$, $R_{\text{TF,vac}}^{\text{(V10)}} = 235.9135\text{ pc}$, radiation-inclusive $G_N(z)$ running ($\Omega_r = 9.1627 \times 10^{-5}$), and $\text{M87}^*$ coupling $\alpha_g = 1.6041$, while keeping the 22-observable SSOT invariant core ($\chi^2 = 1.9421$, $\text{dof} = 4$) 100% intact.
 >
-> * **GitHub Release (`v10.0.0-candidate`):** [View Release & Artifacts](https://github.com)
-> * **Zenodo DOI (`10.5281/zenodo.24644937`):** [View Record & PDF Audit Reports](https://doi.org)
-> * **Audit Suite & Thai Operational Manual:** [`reports_and_v10_draft/`](https://github.com)
+> * **GitHub Release (`v10.0.0-candidate`):** [View Release & Artifacts](https://github.com/suchartorr/RHIT-V8.5-Master-Solution/releases/tag/v10.0.0-candidate)
+> * **Zenodo DOI (`10.5281/zenodo.24644937`):** [View Record & PDF Audit Reports](https://doi.org/10.5281/zenodo.24644937)
+> * **Audit Suite & Thai Operational Manual:** [`reports_and_v10_draft/`](https://github.com/suchartorr/RHIT-V8.5-Master-Solution/tree/main/reports_and_v10_draft)
 
 ---
 
