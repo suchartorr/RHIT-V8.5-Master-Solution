@@ -8,8 +8,8 @@
 
 ## Authoritative Manuscripts
 - Thai Authoritative Manuscript (Markdown): https://raw.githubusercontent.com/suchartorr/RHIT-V8.5-Master-Solution/main/RHIT_V9_0_Paper_TH.md
-- Thai Authoritative Manuscript (PDF): https://github.com/suchartorr/RHIT-V8.5-Master-Solution/blob/main/RHIT_V9_0_Paper_TH.pdf
-- English Manuscript (PDF): https://github.com/suchartorr/RHIT-V8.5-Master-Solution/blob/main/RHIT_V9_0_Paper.pdf
+- Thai Authoritative Manuscript (PDF): https://raw.githubusercontent.com/suchartorr/RHIT-V8.5-Master-Solution/main/RHIT_V9_0_Paper_TH.pdf
+- English Manuscript (PDF): https://raw.githubusercontent.com/suchartorr/RHIT-V8.5-Master-Solution/main/RHIT_V9_0_Paper.pdf
 
 ## Single Source of Truth (SSOT) & Audit Code
 - 15-Digit SSOT Parameter Database: https://raw.githubusercontent.com/suchartorr/RHIT-V8.5-Master-Solution/main/rhit_v9_0_ai_ssot.json
