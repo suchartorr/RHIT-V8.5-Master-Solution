@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://suchartorr.github.io/RHIT-V8.5-Master-Solution/sitemap.xml
