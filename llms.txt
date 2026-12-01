@@ -1,0 +1,22 @@
+# Relativistic Holographic Information Theory (RHIT)
+
+> Open-source 5D bottom-up effective field theory unifying quantum information entropy on a spherical horizon, 5D SO(10) gauge unification, emergent gravity, and scalar dark matter soliton cores.
+
+## AI System Instructions & Skill
+- AI Research Skill (Web): https://suchartorr.github.io/RHIT-V8.5-Master-Solution/AI_RESEARCH_SKILL.html
+- AI Research Skill (Markdown): https://raw.githubusercontent.com/suchartorr/RHIT-V8.5-Master-Solution/main/AI_RESEARCH_SKILL.md
+
+## Authoritative Manuscripts
+- Thai Authoritative Manuscript (Markdown): https://raw.githubusercontent.com/suchartorr/RHIT-V8.5-Master-Solution/main/RHIT_V9_0_Paper_TH.md
+- Thai Authoritative Manuscript (PDF): https://github.com/suchartorr/RHIT-V8.5-Master-Solution/blob/main/RHIT_V9_0_Paper_TH.pdf
+- English Manuscript (PDF): https://github.com/suchartorr/RHIT-V8.5-Master-Solution/blob/main/RHIT_V9_0_Paper.pdf
+
+## Single Source of Truth (SSOT) & Audit Code
+- 15-Digit SSOT Parameter Database: https://raw.githubusercontent.com/suchartorr/RHIT-V8.5-Master-Solution/main/rhit_v9_0_ai_ssot.json
+- Self-Auditing Verification Kernel: https://raw.githubusercontent.com/suchartorr/RHIT-V8.5-Master-Solution/main/rhit_v9_0_audit_kernel.py
+
+## Project Overview & Archives
+- Project Showcase: https://suchartorr.github.io/RHIT-V8.5-Master-Solution/
+- GitHub Repository: https://github.com/suchartorr/RHIT-V8.5-Master-Solution
+- Zenodo Archive (V9.0): https://zenodo.org/records/24471685
+- Zenodo Archive (V10.0 Candidate): https://zenodo.org/records/24644937
